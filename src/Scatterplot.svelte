@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount, tick } from 'svelte';
 	import { scaleLinear, scaleLog } from 'd3-scale';
-  import incrspace from '@stdlib/array/incrspace';
-  import roundn from '@stdlib/math-base-special-roundn';
+	import incrspace from '@stdlib/array/incrspace';
+	import roundn from '@stdlib/math-base-special-roundn';
 	export let points;
 
 	let svg;

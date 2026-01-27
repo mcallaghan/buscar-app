@@ -107,7 +107,7 @@ or the proportion of relevant records we actually identify.
 
 
 
-<p class="border">With p=<b>{p}</b> you have reached your desired recall target
+<p class="border">With p=<b>{p}</b> you can reject the null hypothesis that you have missed your desired recall target.
 <Icon class="btn" id="p-ex" name="question-diamond" />
 
 <p>This is based on assessing the chances of seeing <b>0</b> relevant records from a sample of <b>{d.consecutive.value}</b> records drawn without replacement from a population of <b>{n_urn}</b> documents that contained at least <b>{k_hat}</b> relevant documents. This is calculated using the <a href="https://github.com/stdlib-js/stats-base-dists-hypergeometric-cdf">hypergeometric distribution function</a>.
